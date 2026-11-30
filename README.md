@@ -4,7 +4,9 @@ Saley helps a small sales team know who to contact next and why. I designed and 
 
 This repo is a case study. The production code is private.
 
-![Saley dashboard](docs/dashboard.png)
+![Saley dashboard: the outreach funnel](docs/dashboard.png)
+
+<sub>Names, companies and emails are blurred in every screenshot.</sub>
 
 ## The problem
 
@@ -32,7 +34,7 @@ This repo is a case study. The production code is private.
 | API calls | 2,925 (0 errors) |
 | Automated tests | 3,200+ |
 
-**Outreach funnel:** 1,919 people → 484 contacted → 128 connected → 9 meetings.
+**Outreach funnel (30 Nov 2026, as in the screenshot above):** 1,931 people → 484 contacted → 264 connected → 104 in a conversation → 9 meetings.
 
 ## How it works
 
@@ -71,6 +73,14 @@ flowchart LR
 ```
 
 Data comes in from the left. The worker cleans it, scores it and stores suggestions. The team sees them on the dashboard or gets a Discord ping. When someone approves, the change goes back to the sheet.
+
+## Screenshots
+
+| Suggestions: who to contact next, and why | Signals: scored news about tracked accounts |
+| --- | --- |
+| ![Suggestions](docs/suggestions.png) | ![Signals](docs/signals.png) |
+| **Today: what needs a look now** | **Sources and health: one day of news, from pull to signal** |
+| ![Today cards](docs/today-cards.png) | ![News funnel](docs/news-funnel.png) |
 
 ## Design choices
 
